@@ -1,0 +1,6 @@
+streamlit
+pandas
+matplotlib
+langchain-core
+langchain-groq
+pydantic
